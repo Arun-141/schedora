@@ -52,7 +52,7 @@ schedora/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/schedora.git
+git clone https://github.com/Arun-141/schedora.git 
 ```
 
 2. Navigate to the project folder:
